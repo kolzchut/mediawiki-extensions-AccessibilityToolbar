@@ -5,8 +5,8 @@
 		"Dror S. [FFS] ([http://www.kolzchut.org.il Kol-Zchut])"
 	],
 	"url": "https://github.com/kolzchut/mediawiki-extensions-AccessibilityToolbar",
-	"namemsg": "accessibilityToolbar",
-	"descriptionmsg": "accessibilityToolbar-desc",
+	"namemsg": "accessibilitytoolbar",
+	"descriptionmsg": "accessibilitytoolbar-desc",
 	"license-name": "GPL-2.0+",
 	"type": "other",
 	"manifest_version": 2,
