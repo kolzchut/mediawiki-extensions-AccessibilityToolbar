@@ -12,7 +12,8 @@ module.exports = function ( grunt ) {
 			},
 			all: [
 				'**/*.js{,on}',
-				'!{lib,vendor,node_modules}/**'
+				'!{lib,vendor,node_modules}/**',
+				'!package-lock.json'
 			]
 		},
 		banana: {
