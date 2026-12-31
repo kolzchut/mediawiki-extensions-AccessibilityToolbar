@@ -179,8 +179,8 @@
 	// Base list-group rules (lower specificity) must come before contextual overrides
 	.list-group {
 		--local-list-group-active-color: var( --list-group-active-color, #fff );
-		--local-list-group-active-bg: var( --list-group-active-bg, #5b7f31 );
-		--local-list-group-active-border: var( --list-group-active-border, #5b7f31 );
+		--local-list-group-active-bg: var( --list-group-active-bg, var( --content-accent-color, #557729 ) );
+		--local-list-group-active-border: var( --list-group-active-border, var( --content-accent-color, #557729 ) );
 		padding-left: 0;
 		margin-bottom: 20px;
 	}
